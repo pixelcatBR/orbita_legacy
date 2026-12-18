@@ -1,5 +1,18 @@
-# orbita
+# 📦 Project Archive Notice
 
+This repository is an archive of Orbita Legacy, preserved for historical and educational purposes.
+
+The original project is no longer actively maintained, and its original GitHub repository is no longer available. This archive aims to preserve the source code and keep it accessible for anyone interested in exploring the project.
+
+Please note:
+
+- This is an unofficial archive.
+- I am not the original developer of Orbita.
+- The source code is preserved as found, and compilation has not yet been successfully reproduced.
+- No active development or support is guaranteed.
+
+All original credits and licensing information belong to their respective authors.
+# orbita
 > **Legacy (final).** This repository is the final version of the legacy ELF
 > client (last release: 0.21.44, October 2026). It is no longer being worked on.
 > Development continues on the XEX version, which is not in this repository.
