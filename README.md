@@ -1,6 +1,6 @@
 # 📦 Project Archive Notice
 
-This repository is an archive of Orbita Legacy, preserved for historical and educational purposes.
+This repository is an archive of Orbita Legacy (0.21.44), preserved for historical and educational purposes.
 
 The original project is no longer actively maintained, and its original GitHub repository is no longer available. This archive aims to preserve the source code and keep it accessible for anyone interested in exploring the project.
 
